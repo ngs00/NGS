@@ -7,7 +7,7 @@ permalink: /publications/
 <ol class="publication-list">
   <li class="publication journal">
     <div class="pub-title">
-      <a href="" target="_blank">Mixture of Analytical Reasoning Agents for Autonomous and Explainable Molecular Identification from Multi-Source Analytical Observations</a>
+      <a href="https://doi.org/10.1021/acs.analchem.6c05134" target="_blank">Mixture of Analytical Reasoning Agents for Autonomous and Explainable Molecular Identification from Multi-Source Analytical Observations</a>
     </div>
     <div class="pub-authors">
       <strong>Gyoung S. Na<sup>*</sup></strong>, Yecheol Rho<sup>*</sup>
