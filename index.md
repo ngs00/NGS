@@ -34,8 +34,6 @@ title: Home
     <div class="interest-item">
       <strong>Representation Learning</strong>
       <p>
-        Graph Representation Learning
-        <span>·</span>
         Latent-Variable Generative Models
         <span>·</span>
         Cross-Modal Representation Learning
